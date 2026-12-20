@@ -1,0 +1,28 @@
+const base = { width: 20, height: 20, viewBox: '0 0 24 24', fill: 'none', stroke: 'currentColor', strokeWidth: 1.7, strokeLinecap: 'round', strokeLinejoin: 'round', 'aria-hidden': true }
+
+const make = (children) => (props) => <svg {...base} {...props}>{children}</svg>
+
+export const IconBag = make(<><path d="M5 8h14l-1 12H6z" /><path d="M9 8V6a3 3 0 0 1 6 0v2" /></>)
+export const IconSearch = make(<><circle cx="11" cy="11" r="6.5" /><path d="M20 20l-4-4" /></>)
+export const IconMenu = make(<><path d="M4 7h16M4 12h16M4 17h10" /></>)
+export const IconClose = make(<><path d="M6 6l12 12M18 6L6 18" /></>)
+export const IconTruck = make(<><path d="M3 6h11v10H3z" /><path d="M14 9h4l3 3v4h-7" /><circle cx="7" cy="17.5" r="1.8" /><circle cx="17" cy="17.5" r="1.8" /></>)
+export const IconPeak = make(<><path d="M3 19l6-10 4 6 2-3 6 7z" /><path d="M9 9l1.5 2.5L12 10" /></>)
+export const IconHome = make(<><path d="M4 11l8-6 8 6v8H4z" /><path d="M10 19v-5h4v5" /></>)
+export const IconGrid = make(<><rect x="4" y="4" width="6.5" height="6.5" rx="1" /><rect x="13.5" y="4" width="6.5" height="6.5" rx="1" /><rect x="4" y="13.5" width="6.5" height="6.5" rx="1" /><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1" /></>)
+export const IconKit = make(<><rect x="5" y="7" width="14" height="13" rx="3" /><path d="M9 7V5h6v2M5 12h14" /></>)
+export const IconStar = make(<><path d="M12 4l2.4 5 5.6.6-4.2 3.8 1.2 5.5L12 16.2 7 19l1.2-5.6L4 9.6 9.6 9z" /></>)
+export const IconPlus = make(<><path d="M12 5v14M5 12h14" /></>)
+export const IconMinus = make(<><path d="M5 12h14" /></>)
+export const IconCheck = make(<><path d="M5 12.5l4.5 4.5L19 7.5" /></>)
+export const IconArrow = make(<><path d="M5 12h14M13 6l6 6-6 6" /></>)
+export const IconBack = make(<><path d="M19 12H5M11 6l-6 6 6 6" /></>)
+export const IconRuler = make(<><path d="M3 15l12-12 6 6L9 21z" /><path d="M7 11l2 2M10 8l2 2M13 5l2 2" /></>)
+export const IconFilter = make(<><path d="M4 6h16M7 12h10M10 18h4" /></>)
+export const IconPin = make(<><path d="M12 21s-6-6-6-11a6 6 0 0 1 12 0c0 5-6 11-6 11z" /><circle cx="12" cy="10" r="2.2" /></>)
+export const IconCalendar = make(<><rect x="4" y="5" width="16" height="15" rx="2" /><path d="M4 10h16M9 3v4M15 3v4" /></>)
+export const IconShield = make(<><path d="M12 3l7 3v6c0 4-3 7.5-7 9-4-1.5-7-5-7-9V6z" /><path d="M9 12l2 2 4-4" /></>)
+export const IconChat = make(<><path d="M4 18l1.4-4A7.5 7.5 0 1 1 9 19z" /><path d="M9.5 9.5c0 3 2 5 5 5l1-1.5-2-1-1 .8c-.8-.4-1.4-1-1.8-1.8l.8-1-1-2z" strokeWidth="1.2" /></>)
+export const IconTrash = make(<><path d="M5 7h14M10 7V5h4v2M7 7l1 13h8l1-13" /></>)
+export const IconInstagram = make(<><rect x="4" y="4" width="16" height="16" rx="5" /><circle cx="12" cy="12" r="3.6" /><circle cx="16.8" cy="7.2" r=".8" fill="currentColor" /></>)
+export const IconTiktok = make(<><path d="M14 4v10.5a3.5 3.5 0 1 1-3.5-3.5" /><path d="M14 4c.5 2.6 2.3 4.2 5 4.4" /></>)
